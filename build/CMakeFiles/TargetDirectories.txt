@@ -1,0 +1,5 @@
+/home/ne_mene/Documents/cells/build/CMakeFiles/shared.dir
+/home/ne_mene/Documents/cells/build/CMakeFiles/Client.dir
+/home/ne_mene/Documents/cells/build/CMakeFiles/Server.dir
+/home/ne_mene/Documents/cells/build/CMakeFiles/edit_cache.dir
+/home/ne_mene/Documents/cells/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/Client.dir/link.d CMakeFiles/Client.dir/client/main.c.o CMakeFiles/shared.dir/shared/grid.c.o -o Client  /usr/lib/libraylib.so -L/usr/lib -lraylib

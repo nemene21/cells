@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/ne_mene/Documents/cells/build",
+  "command": "/usr/bin/cc  -I/home/ne_mene/Documents/cells/shared -I/home/ne_mene/Documents/cells/include  -o CMakeFiles/shared.dir/shared/grid.c.o -c /home/ne_mene/Documents/cells/shared/grid.c",
+  "file": "/home/ne_mene/Documents/cells/shared/grid.c",
+  "output": "CMakeFiles/shared.dir/shared/grid.c.o"
+},
+{
+  "directory": "/home/ne_mene/Documents/cells/build",
+  "command": "/usr/bin/cc  -I/home/ne_mene/Documents/cells/client -I/home/ne_mene/Documents/cells/shared -I/home/ne_mene/Documents/cells/include -Wall -Wextra -O2 -g -I/usr/include -o CMakeFiles/Client.dir/client/main.c.o -c /home/ne_mene/Documents/cells/client/main.c",
+  "file": "/home/ne_mene/Documents/cells/client/main.c",
+  "output": "CMakeFiles/Client.dir/client/main.c.o"
+},
+{
+  "directory": "/home/ne_mene/Documents/cells/build",
+  "command": "/usr/bin/cc  -I/home/ne_mene/Documents/cells/server -I/home/ne_mene/Documents/cells/shared -I/home/ne_mene/Documents/cells/include -Wall -Wextra -O2 -g -o CMakeFiles/Server.dir/server/main.c.o -c /home/ne_mene/Documents/cells/server/main.c",
+  "file": "/home/ne_mene/Documents/cells/server/main.c",
+  "output": "CMakeFiles/Server.dir/server/main.c.o"
+}
+]

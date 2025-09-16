@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/Server.dir/link.d CMakeFiles/Server.dir/server/main.c.o CMakeFiles/shared.dir/shared/grid.c.o -o Server

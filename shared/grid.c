@@ -1,0 +1,5 @@
+
+void silly() {
+  int a = 12;
+  int b = a + 2;
+}
